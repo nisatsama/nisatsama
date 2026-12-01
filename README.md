@@ -31,17 +31,6 @@ ShelfSense/    # Full-stack retail inventory intelligence platform
                # Multi-location inventory, concurrent reservations and demand forecasting
 ```
 
-
-```bash
-nisat@dev:~$ cat engineering-principles.md
-
-01. Understand the problem before choosing the technology.
-02. Design for failure, not just the happy path.
-03. Write tests for edge cases and concurrency.
-04. Prefer maintainable architecture over unnecessary complexity.
-05. Build, test, deploy, and continuously improve.
-```
-
 ```bash
 nisat@dev:~$ exit
 
