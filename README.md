@@ -12,7 +12,7 @@ engineering, system reliability, and production-minded software.
 ```yaml
 # tech-stack.yml
 
-languages:    [Java, JavaScript, SQL, C]
+languages:    [Java, JavaScript, Python]
 backend:      [Spring Boot, Spring Security, Spring Data JPA, REST APIs, JWT, OAuth2]
 databases:    [PostgreSQL, MySQL, MongoDB, Redis]
 messaging:    [Apache Kafka]
