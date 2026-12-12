@@ -4,7 +4,8 @@ nisat@dev:~$ whoami
 Nisat Sama
 Software Engineer | Backend Systems | AI Engineering | Open Source
 
-Building reliable backend systems and AI-powered applications. Interested in distributed systems, database engineering, application security, and open-source software.
+Building reliable backend systems and AI-powered applications.
+Interested in distributed systems, database engineering, application security, and open-source software.
 ```
 
 ```yaml
