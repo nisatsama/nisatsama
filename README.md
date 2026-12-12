@@ -2,7 +2,7 @@
 nisat@dev:~$ whoami
 
 Nisat Sama
-Java Backend Developer | Spring Boot | Distributed Systems
+Software Engineer | Backend Systems | AI Engineering | Open Source
 
 Building reliable backend systems with Java, Spring Boot, and
 event-driven architecture. Focused on scalable APIs, database
