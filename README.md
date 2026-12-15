@@ -1,3 +1,4 @@
+
 ```bash
 nisat@dev:~$ whoami
 
@@ -29,7 +30,7 @@ HookForge/     # Multi-tenant webhook delivery infrastructure
 ShelfSense/    # Full-stack retail inventory intelligence platform
                # Multi-location inventory, concurrent reservations and demand forecasting
 ```
-```
+
 ## Open Source Contributions
 
 Contributed to established open-source projects through merged pull requests, focusing on security, accessibility, documentation, and developer experience.
@@ -41,8 +42,8 @@ Contributed to established open-source projects through merged pull requests, fo
 | [Pugdom](https://github.com/Pugdom/pugdom/pull/65) | Contributed improvements to the Pugdom project. | Merged |
 
 **3 merged PRs** across Jenkins, OWASP, and Pugdom.
-```
-```
+
+```bash
 nisat@dev:~$ git log --merged --oneline --open-source
 
 3 merged pull requests
@@ -53,7 +54,6 @@ nisat@dev:~$ git log --merged --oneline --open-source
 nisat@dev:~$ exit
 
 Connection to localhost closed.
-```bash
 ```
 
 ---
