@@ -29,11 +29,31 @@ HookForge/     # Multi-tenant webhook delivery infrastructure
 ShelfSense/    # Full-stack retail inventory intelligence platform
                # Multi-location inventory, concurrent reservations and demand forecasting
 ```
+```
+## Open Source Contributions
 
-```bash
+Contributed to established open-source projects through merged pull requests, focusing on security, accessibility, documentation, and developer experience.
+
+| Project | Contribution | Status |
+|---|---|---|
+| [Jenkins](https://github.com/jenkinsci/jenkins/pull/28008) | Updated Danish localization and notification changelog text. | Merged |
+| [OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries/pull/3199) | Added Python Pickle deserialization security hardening guidance. | Merged |
+| [Pugdom](https://github.com/Pugdom/pugdom/pull/65) | Contributed improvements to the Pugdom project. | Merged |
+
+**3 merged PRs** across Jenkins, OWASP, and Pugdom.
+```
+```
+nisat@dev:~$ git log --merged --oneline --open-source
+
+3 merged pull requests
+├── jenkinsci/jenkins
+├── OWASP/CheatSheetSeries
+└── Pugdom/pugdom
+
 nisat@dev:~$ exit
 
 Connection to localhost closed.
+```bash
 ```
 
 ---
