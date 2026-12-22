@@ -32,15 +32,27 @@ ShelfSense/    # Full-stack retail inventory intelligence platform
 ```
 
 ```bash
+```bash
 nisat@dev:~$ git log --merged --oneline --open-source
 
-3 merged pull requests
+Merged Pull Requests
+
+5 notable contributions
 ├── jenkinsci/jenkins
+│   └── Jenkins Core
+├── jenkins-infra/jenkins.io
+│   └── Shareable roadmap URL filters (#9855)
 ├── OWASP/CheatSheetSeries
-└── Pugdom/pugdom
+├── Pugdom/pugdom
+└── firstcontributions/first-contributions
+
+Code Reviews
+
+1 review submitted
+└── jenkinsci/jenkins
+    └── PR #28191 — ApiTokenStore logging improvement
 
 nisat@dev:~$ exit
-
 Connection to localhost closed.
 ```
 
