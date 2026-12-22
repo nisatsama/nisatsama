@@ -1,12 +1,7 @@
 ```bash
 nisat@dev:~$ whoami
-
-Nisat Sama
-
 Software Engineer | Backend Systems | Open Source
-
 Building reliable backend systems and AI-powered applications.
-
 Interested in distributed systems, database engineering, application security, and open-source software.
 ```
 
