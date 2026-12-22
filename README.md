@@ -37,20 +37,23 @@ nisat@dev:~$ git log --merged --oneline --open-source
 
 Merged Pull Requests
 
-5 notable contributions
+Merged Pull Requests
+
+4 notable contributions
 ├── jenkinsci/jenkins
-│   └── Jenkins Core
+│   └── Jenkins Core — #28008
 ├── jenkins-infra/jenkins.io
-│   └── Shareable roadmap URL filters (#9855)
+│   └── Roadmap URL filters — #9855
 ├── OWASP/CheatSheetSeries
-├── Pugdom/pugdom
-└── firstcontributions/first-contributions
+│   └── Python pickle hardening — #3199
+└── Pugdom/pugdom
+    └── Contribution — #65
 
 Code Reviews
 
-1 review submitted
-└── jenkinsci/jenkins
-    └── PR #28191 — ApiTokenStore logging improvement
+jenkinsci/jenkins
+└── ApiTokenStore logging improvement — #28191
+    └── Technical review submitted
 
 nisat@dev:~$ exit
 Connection to localhost closed.
