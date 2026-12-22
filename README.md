@@ -33,10 +33,7 @@ ShelfSense/
   # Full-stack retail inventory intelligence platform
   # Multi-location inventory, concurrent reservations and demand forecasting
 ```
-
-### Open Source Contributions
-
-```text
+```bash
 nisat@dev:~$ git log --merged --oneline --open-source
 
 Merged Pull Requests
@@ -56,7 +53,8 @@ Code Reviews
 jenkinsci/jenkins
 └── ApiTokenStore logging improvement — #28191
     └── Technical review submitted
-
+``` 
+```bash
 nisat@dev:~$ exit
 Connection to localhost closed.
 ```
