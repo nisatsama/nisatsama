@@ -58,9 +58,3 @@ jenkinsci/jenkins
 nisat@dev:~$ exit
 Connection to localhost closed.
 ```
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nisatsama&style=flat-square&color=555555&label=PROFILE+VISITS" alt="Profile views" />
-</p>
