@@ -60,10 +60,3 @@ jenkinsci/jenkins
 nisat@dev:~$ exit
 Connection to localhost closed.
 ```
-
-**Pull requests:**
-- [Jenkins Core #28008](https://github.com/jenkinsci/jenkins/pull/28008)
-- [Jenkins.io #9855](https://github.com/jenkins-infra/jenkins.io/pull/9855)
-- [OWASP #3199](https://github.com/OWASP/CheatSheetSeries/pull/3199)
-- [Pugdom #65](https://github.com/Pugdom/pugdom/pull/65)
-- [Jenkins review #28191](https://github.com/jenkinsci/jenkins/pull/28191)
