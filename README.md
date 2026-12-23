@@ -21,11 +21,12 @@ nisat@dev:~$ git log --merged --oneline --open-source
 
 Merged Pull Requests
 
-4 notable contributions
+5 notable contributions
 ├── jenkinsci/jenkins
 │   └── Jenkins Core — #28008
 ├── jenkins-infra/jenkins.io
-│   └── Roadmap URL filters — #9855
+│   ├── Roadmap URL filters — #9855
+│   └── Feedback form accessibility fix — #9873
 ├── OWASP/CheatSheetSeries
 │   └── Python pickle hardening — #3199
 └── Pugdom/pugdom
