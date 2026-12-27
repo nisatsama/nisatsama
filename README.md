@@ -21,23 +21,30 @@ nisat@dev:~$ git log --merged --oneline --open-source
 
 Merged Pull Requests
 
-5 notable contributions
+6 notable contributions
 ├── jenkinsci/jenkins
 │   └── Jenkins Core — #28008
 ├── jenkins-infra/jenkins.io
 │   ├── Roadmap URL filters — #9855
-│   └── Feedback form accessibility fix — #9873
+│   ├── Feedback form accessibility fix — #9873
+│   └── Lightbox focus restoration & responsive cleanup — #9906
 ├── OWASP/CheatSheetSeries
 │   └── Python pickle hardening — #3199
 └── Pugdom/pugdom
     └── Contribution — #65
 
-Code Reviews
+Code Reviews & Technical Reviews
 
-jenkinsci/jenkins
-└── ApiTokenStore logging improvement — #28191
-    └── Technical review submitted
-``` 
+├── jenkinsci/jenkins
+│   └── ApiTokenStore logging improvement — #28191
+│       └── Technical review submitted
+└── appbaseio/reactivesearch-api
+    └── AI Answer model compatibility — #403
+        └── Suggested changes and approved implementation
+            └── Closed after 9.5.0 release addressed the issue
+
+nisat@dev:~$
+```
 ```yaml
 # tech-stack.yml
 
