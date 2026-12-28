@@ -43,7 +43,6 @@ Code Reviews & Technical Reviews
         └── Suggested changes and approved implementation
             └── Closed after 9.5.0 release addressed the issue
 
-nisat@dev:~$
 ```
 ```yaml
 # tech-stack.yml
